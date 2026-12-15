@@ -50,6 +50,5 @@
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GastonUFernandez&show_icons=true&theme=tokyonight&hide_border=true" alt="Gastón's GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GastonUFernandez&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>  
